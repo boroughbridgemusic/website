@@ -1,0 +1,18 @@
+{{ $padding_classes := "" }}
+{{ $padding_attributes := "" }}
+{{ if .padding }}
+  {{ $padding_classes = "bam-padded" }}
+  {{ $padding_attributes = safe.HTMLAttr (printf "style = \"--padding: %drem;\"" .padding) }}
+{{ end }}
+
+{{ if .highlighted }}
+<div class="bam-section bam-highlighted">
+  <div class="bam-container {{ $padding_classes }}" {{ $padding_attributes }}>
+  {{ .content }}
+  </div>
+</div>
+{{ else }}
+<div class="bam-section bam-container {{ $padding_classes }}" {{ $padding_attributes }}>
+  {{ .content }}
+</div>
+{{ end }}

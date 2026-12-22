@@ -1,0 +1,12 @@
+{{ $information := partial "blocks/inner/information.html" (dict
+  "centered_title" .centered_title
+  "centered_text" .centered_text
+  "text" .text
+  "button" .button
+) }}
+
+{{ partial "section.html" (dict
+  "highlighted" .highlighted
+  "padding" .padding
+  "content" $information
+) }}

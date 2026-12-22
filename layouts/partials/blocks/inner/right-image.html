@@ -1,0 +1,10 @@
+<div class="bam-split" style="--split-ratio: 80;">
+  <div class="bam-split-left bam-split-foreground">
+    {{ .text | markdownify }}
+  </div>
+  <div class="bam-split-right bam-split-background">
+    <div class="bam-balanced">
+      <img src="/images/{{ .image }}" class="bam-rounded">
+    </div>
+  </div>
+</div>

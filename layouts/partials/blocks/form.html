@@ -1,0 +1,9 @@
+{{ $form := partial "blocks/inner/form.html" (dict
+  "centered_title" .centered_title
+  "title" .title
+  "form" .form
+) }}
+
+{{ partial "section.html" (dict
+  "content" $form
+) }}

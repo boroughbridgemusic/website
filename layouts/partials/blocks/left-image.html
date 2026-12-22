@@ -1,0 +1,8 @@
+{{ $left_image := partial "blocks/inner/left-image.html" (dict
+  "image" .image
+  "text" .text
+) }}
+
+{{ partial "section.html" (dict
+  "content" $left_image
+) }}

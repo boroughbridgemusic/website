@@ -1,0 +1,7 @@
+{{ range .Params.blocks }}
+  {{ if templates.Exists (printf "partials/blocks/%s.html" .type) }}
+    {{ partial (printf "blocks/%s.html" .type) . }}
+  {{ else }}
+    <!-- Missing block type: {{ .type }} -->
+  {{ end }}
+{{ end }}

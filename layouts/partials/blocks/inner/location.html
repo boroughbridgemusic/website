@@ -1,0 +1,23 @@
+{{ $container_classes := cond .centered_title "bam-centered-title" "" }}
+
+<div class="{{ $container_classes }}">
+  <h2>{{ .title }}</h2>
+  <p class="bam-centered">{{ .address }}</p>
+  <div class="bam-location">
+    {{ if .osm_link }}
+    <a href="{{ .osm_link }}">
+      <img src="/images/osm.png">
+    </a>
+    {{ end }}
+    {{ if .google_maps_link }}
+    <a href="{{ .google_maps_link }}">
+      <img src="/images/google-maps.png">
+    </a>
+    {{ end }}
+    {{ if .apple_maps_link }}
+    <a href="{{ .apple_maps_link }}">
+      <img src="/images/apple-maps.svg">
+    </a>
+    {{ end }}
+  </div>
+</div>

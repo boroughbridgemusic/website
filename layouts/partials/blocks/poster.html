@@ -1,0 +1,10 @@
+{{ $image_classlist := cond .rounded "bam-rounded" "" }}
+
+{{ if .title }}
+<div class="bam-centered">
+  <h2>{{ .title }}</h2>
+</div>
+{{ end }}
+<div class="bam-centered bam-poster">
+  <img src="/images/{{ .image }}" class="{{ $image_classlist }}">
+</div>

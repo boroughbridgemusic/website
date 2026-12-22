@@ -1,0 +1,64 @@
+baseURL = "https://www.boroughbridge-music.com"
+locale = "en-gb"
+title = "Boroughbridge Academy of Music"
+
+[[menus.main]]
+  name = "Individual Lessons"
+  pageRef = "/individual-lessons"
+  weight = 1
+
+[[menus.main]]
+  name = "Community Choir"
+  pageRef = "/community-choir"
+  weight = 2
+
+[[menus.main]]
+  name = "Saxophone Orchestra"
+  pageRef = "/saxophone-orchestra"
+  weight = 3
+
+[[menus.main]]
+  name = "Information for Schools"
+  pageRef = "/information-for-schools"
+  weight = 4
+
+[[menus.main]]
+  name = "Uniform Orders"
+  pageRef = "/uniform-orders"
+  weight = 5
+
+[[menus.main]]
+  name = "Booking Enquiry"
+  pageRef = "/booking-enquiry"
+  weight = 6
+
+[[menus.main]]
+  name = "Student / Parent Login"
+  pageRef = "/student-parent-login"
+  weight = 7
+
+[[menus.main]]
+  name = "Contact"
+  pageRef = "/contact"
+  weight = 8
+
+[[menus.main]]
+  name = "Testimonials"
+  pageRef = "/testimonials"
+  weight = 9
+
+[[menus.main]]
+  name = "Upcoming Events"
+  pageRef = "/upcoming-events"
+  weight = 10
+
+[[menus.main]]
+  name = "Upcoming Events"
+  pageRef = "/upcoming-events"
+  weight = 10
+
+[params.locations.boroughbridge-library]
+  address = "Boroughbridge Community Library, Boroughbridge, YO51 9AR"
+  osm = "https://www.openstreetmap.org/node/4175020486"
+  google_maps = "https://maps.app.goo.gl/ucLNEhMamhbu4yj27"
+  apple_maps = "https://maps.apple/p/xIMdgdPhJREPej"

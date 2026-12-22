@@ -1,0 +1,15 @@
+{{ $location_data := index site.Params.locations "boroughbridge-library" }}
+
+{{ $location := partial "blocks/inner/location.html" (dict
+  "centered_title" .centered_title
+  "title" .title
+  "address" $location_data.address
+  "osm_link" $location_data.osm
+  "google_maps_link" $location_data.google_maps
+  "apple_maps_link" $location_data.apple_maps
+) }}
+
+{{ partial "section.html" (dict
+  "highlighted" .highlighted
+  "content" $location
+) }}

@@ -1,0 +1,230 @@
+@import url(https://fonts.bunny.net/css?family=montserrat:400);
+
+:root {
+  --almost-black: #222222;
+  --almost-white: #eeeeee;
+  --highlight-primary: #810947;
+  --light-selectable: #ffffff44;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-family: Montserrat;
+  color: var(--almost-black);
+}
+main {
+  flex: 1;
+}
+footer {
+  margin-top: 1rem;
+  border-top: 2px solid
+    color-mix(in hsl, var(--highlight-primary), #ffffff 60%);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+.bam-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.bam-section {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.bam-section.bam-highlighted {
+  --highlighted-background: var(--highlight-primary);
+  --highlighted-color: var(--almost-white);
+  background: var(--highlight-primary);
+  color: var(--almost-white);
+  margin-inline: calc(50% - 50vw);
+}
+
+.bam-banner-image {
+  width: 100%;
+  height: 40vh;
+  overflow: hidden;
+}
+.bam-banner-image > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bam-centered {
+  display: flex;
+  justify-content: center;
+}
+.bam-centered-text p, h3, h4, h5, h6 {
+  text-align: center;
+}
+.bam-centered-title h2 {
+  text-align: center;
+}
+
+.bam-balanced {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+}
+
+.bam-logo-row {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 1rem;
+  gap: 2rem;
+}
+.bam-logo-row > figure {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+}
+.bam-logo-row > figure > img {
+  display: block;
+  max-width: 100%;
+  max-height: 20vh;
+  object-fit: contain;
+}
+
+.bam-top-bar {
+  padding: 1rem 0;
+  background: var(--highlight-primary);
+}
+.bam-top-bar > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.bam-top-bar a {
+  color: var(--almost-white);
+  text-decoration: none;
+  min-width: 13rem;
+}
+.bam-top-bar h1 {
+  font-size: 1.5rem;
+}
+.bam-top-bar nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.bam-top-bar nav li {
+  padding: 0.25rem;
+  margin: 0.1rem 0.1rem;
+  background: var(--light-selectable);
+  border-radius: 0.5rem;
+}
+.bam-top-bar nav a {
+  text-decoration: none;
+  color: var(--almost-white);
+}
+
+.bam-split {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+.bam-split > .bam-split-left {
+  flex: var(--split-ratio);
+}
+.bam-split > .bam-split-right {
+  flex: calc(100 - var(--split-ratio));
+}
+.bam-split img {
+  width: 100%;
+  height: auto;
+}
+
+.bam-rounded {
+  border-radius: 1rem;
+}
+
+.bam-location {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: 1rem;
+  gap: 1rem;
+}
+.bam-location > a {
+  background: white;
+  padding: 0.5rem;
+  border-radius: 1rem;
+}
+.bam-location > a > img {
+  height: 5rem;
+}
+
+.bam-padded {
+  padding-top: var(--padding, 0rem);
+  padding-bottom: var(--padding, 0rem);
+}
+
+.bam-information button {
+  background: var(--highlighted-color, var(--highlight-primary));
+  color: var(--highlighted-background, var(--almost-white));
+  padding: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.bam-poster img {
+  height: 80vh;
+}
+
+@media only screen and (max-width: 768px) {
+  .bam-top-bar h1 {
+    text-align: center;
+  }
+  .bam-top-bar > div {
+    flex-direction: column;
+  }
+
+  .bam-split {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .bam-split:has(.bam-rounded) {
+    border-radius: 1rem;
+  }
+  .bam-split-background {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+  }
+  .bam-split-background img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .bam-split-foreground {
+    padding: 1rem;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    box-sizing: border-box;
+    background: rgb(255 255 255 / 70%);
+  }
+}

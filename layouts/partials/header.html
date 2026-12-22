@@ -1,0 +1,14 @@
+<header class="bam-top-bar">
+  <div class="bam-container">
+    <a href="{{ "/" | relURL }}">
+      <h1>Boroughbridge & Knaresborough Academies of Music</h1>
+    </a>
+    <nav>
+      <ul>
+        {{ range site.Menus.main }}
+          <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+  </div>
+</header>
