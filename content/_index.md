@@ -10,7 +10,7 @@ blocks:
       education for over 25 years as a Head of Performing Arts and
       classroom teacher.
 
-      Fiona holds a 100% pass rate for students taking vocal, instrumental and
+      Fiona holds a 100% pass rate for students taking vocal, instrumental, Lamda and
       theory exams through the Associated Boards of the Royal Schools of Music
       and Trinity College London with most achieving high merits or
       distinctions.
