@@ -8,10 +8,12 @@ blocks:
 
       I offer bespoke instrumental and musical theatre singing lessons to suit
       each learner. Learn for fun, or follow the traditional examination
-      routes. All ages* and needs catered for in a fun, supportive and engaging
+      routes. 
+      
+      All ages* and needs catered for in a fun, supportive and engaging
       environment.
 
-      \* Children from Year 1
+      _\* Children from Year 1_
   - type: information
     centered_title: true
     highlighted: true
@@ -37,8 +39,11 @@ blocks:
 
       Lessons take place at the Jubilee Room (above Boroughbridge Library) or
       in our studio in Knaresborough.
-  - type: form
-    centered_title: true
-    title: Register for Individual Lessons
-    form: FORM_EMBED
+  - type: information
+    centered_text: true
+    text: |
+      Register for Individual Lessons
+    button:
+      text: Register Here
+      link: https://forms.gle/RxD4YxKAMzfnctki9
 ---

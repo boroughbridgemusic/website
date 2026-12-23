@@ -7,7 +7,7 @@ blocks:
 
       Fiona studied music performance at Leeds College of Music before
       completing her PGCE in Secondary Music. She has worked in secondary
-      education for the last 25 years as a Head of Performing Arts and
+      education for over 25 years as a Head of Performing Arts and
       classroom teacher.
 
       Fiona holds a 100% pass rate for students taking vocal, instrumental and

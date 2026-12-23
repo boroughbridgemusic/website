@@ -6,11 +6,14 @@ blocks:
   - type: information
     centered_title: true
     centered_text: true
+    button:
+      text: Contact Us
+      link: /contact
     text: |
       ## Boroughbridge Saxophone Orchestra
 
-      Our Saxophone Orchestra meets on the first Sunday of each month at the
-      Jubilee Room (Above Boroughbridge Library) from 10am until 12pm. We have
+      Our Saxophone Orchestra meets on the first and third Sunday of each month at the
+      Jubilee Room (above Boroughbridge Library) from 10am until 12pm. We have
       performed locally a number of times since we formed in 2025.
 
       There are no auditions to join our Orchestra, although as a guide you

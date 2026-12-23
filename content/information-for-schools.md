@@ -13,14 +13,18 @@ blocks:
     highlighted: true
     centered_text: true
     text: |
-      ### Whole Class Curriculum Music Teaching (PPA Cover)
-      ### Individual Instrumental Tuition (Parents invoiced by us)
-      ### Small Group Instrumental Tuition
-      ### Musical Theatre Workshops
-      ### School Productions
-      ### After School Enrichment
+      - Whole Class Curriculum Music Teaching (PPA Cover)
+      - School Choirs
+      - Individual Instrumental Tuition (Parents invoiced by us)
+      - Small Group Instrumental Tuition
+      - Musical Theatre Workshops
+      - After School Enrichment
+      - School Productions
   - type: information
     centered_text: true
+    button:
+      text: Contact Us
+      link: /contact
     text: |
-      ### Please contact us for pricing
+      Please contact us for pricing
 ---
