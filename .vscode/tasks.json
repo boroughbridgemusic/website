@@ -2,6 +2,15 @@
   "version": "2.0.0",
   "tasks": [
     {
+      "label": "Run Locally",
+      "dependsOn": ["Hugo: Server", "Hugo: Browser Window"],
+      "dependsOrder": "parallel",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
       "label": "Hugo: Server",
       "type": "shell",
       "command": "hugo",
@@ -22,13 +31,45 @@
       "hide": true
     },
     {
-      "label": "Hugo: Preview",
-      "dependsOn": ["Hugo: Server", "Hugo: Browser Window"],
-      "dependsOrder": "parallel",
-      "group": {
-        "kind": "build",
-        "isDefault": true
-      }
+      "label": "Publish",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "Stage content",
+        "Commit content",
+        "Push branch"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Stage content",
+      "type": "process",
+      "command": "git",
+      "args": ["add", "--", "content"],
+      "problemMatcher": [],
+      "hide": true
+    },
+    {
+      "label": "Commit content",
+      "type": "process",
+      "command": "git",
+      "args": [
+        "commit",
+        "--only",
+        "-m",
+        "Update content",
+        "--",
+        "content"
+      ],
+      "problemMatcher": [],
+      "hide": true
+    },
+    {
+      "label": "Push branch",
+      "type": "process",
+      "command": "git",
+      "args": ["push"],
+      "problemMatcher": [],
+      "hide": true
     }
   ]
 }
