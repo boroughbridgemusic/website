@@ -26,7 +26,7 @@ blocks:
       button:
         text: Order Community Choir Uniform Here
         link: https://docs.google.com/forms/d/e/1FAIpQLSc9UlgzHr0BV33Ch5ZXoFKlPFud8eHbhjIoa5urV5-1mkajVQ/viewform?usp=send_form
-      image: community-choir.jpg
+      image: community-choir-logo.jpg
     right:
       type: information
       centered_title: true
@@ -40,5 +40,5 @@ blocks:
       button:
         text: Order Saxophone Orchestra Uniform Here
         link: https://docs.google.com/forms/d/e/1FAIpQLSeON1qm2oSEfsOvhhZMYbANhpuz8ZAjCI4id5jnmTU0QwCE7g/viewform?usp=send_form
-      image: saxophone-orchestra.jpg
+      image: saxophone-orchestra-logo.jpg
 ---
