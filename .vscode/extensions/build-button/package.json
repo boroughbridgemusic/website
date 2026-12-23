@@ -1,0 +1,48 @@
+{
+  "name": "build-button",
+  "displayName": "Build Button",
+  "description": "Adds a status bar button to run the workspace build task.",
+  "version": "1.0.0",
+  "publisher": "lwad",
+  "engines": {
+    "vscode": "^1.89.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "buildButton",
+          "title": "BAM Build",
+          "icon": "icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "buildButton": [
+        {
+          "id": "buildButton.sidebar",
+          "name": "Build",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "buildButton.runBuild",
+        "title": "Run Build Task"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "buildButton.runBuild",
+          "when": "view == buildButton.sidebar",
+          "group": "navigation"
+        }
+      ]
+    }
+  }}
