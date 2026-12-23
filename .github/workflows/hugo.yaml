@@ -3,6 +3,8 @@ name: Deploy Hugo site to Pages
 on:
   push:
     branches: ["main"]
+    paths-ignore:
+      - ".vscode/**"
 
   # Allows manually trigger.
   workflow_dispatch:

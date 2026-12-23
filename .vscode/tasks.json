@@ -70,6 +70,13 @@
       "args": ["push"],
       "problemMatcher": [],
       "hide": true
+    },
+    {
+      "label": "Fetch Changes",
+      "type": "process",
+      "command": "git",
+      "args": ["pull", "--rebase"],
+      "problemMatcher": []
     }
   ]
 }
