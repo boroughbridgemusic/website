@@ -8,7 +8,7 @@ blocks:
     centered_text: true
     button:
       text: Contact Us
-      link: /contact
+      link: /contact-us
     text: |
       ## Boroughbridge Saxophone Orchestra
 

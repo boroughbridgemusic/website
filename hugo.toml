@@ -28,29 +28,24 @@ title = "Boroughbridge Academy of Music"
   weight = 5
 
 [[menus.main]]
-  name = "Booking Enquiry"
-  pageRef = "/booking-enquiry"
+  name = "Student / Parent Login"
+  url = "https://app.mymusicstaff.com/"
   weight = 6
 
 [[menus.main]]
-  name = "Student / Parent Login"
-  url = "https://app.mymusicstaff.com/"
+  name = "Contact Us"
+  pageRef = "/contact-us"
   weight = 7
-
-[[menus.main]]
-  name = "Contact"
-  pageRef = "/contact"
-  weight = 8
 
 [[menus.main]]
   name = "Testimonials"
   pageRef = "/testimonials"
-  weight = 9
+  weight = 8
 
 [[menus.main]]
   name = "Upcoming Events"
   pageRef = "/upcoming-events"
-  weight = 10
+  weight = 9
 
 [params.locations.boroughbridge-library]
   address = "Boroughbridge Community Library, Boroughbridge, YO51 9AR"

@@ -24,7 +24,7 @@ blocks:
     centered_text: true
     button:
       text: Contact Us
-      link: /contact
+      link: /contact-us
     text: |
-      Please contact us for pricing
+      #### Please contact us for pricing
 ---

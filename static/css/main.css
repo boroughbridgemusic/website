@@ -181,6 +181,7 @@ h6 {
 .bam-information button {
   background: var(--highlighted-color, var(--highlight-primary));
   color: var(--highlighted-background, var(--almost-white));
+  margin-top: 1rem;
   padding: 1rem;
   border: none;
   border-radius: 0.5rem;

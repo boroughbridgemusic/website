@@ -42,7 +42,7 @@ blocks:
   - type: information
     centered_text: true
     text: |
-      Register for Individual Lessons
+      #### Register for Individual Lessons
     button:
       text: Register Here
       link: https://forms.gle/RxD4YxKAMzfnctki9
