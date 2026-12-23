@@ -1,4 +1,4 @@
-{{ $container_classes := printf "%s %s %s" (cond .centered_title "bam-centered-title" "") (cond .centered_text "bam-centered-text" "") }}
+{{ $container_classes := printf "%s %s" (cond .centered_title "bam-centered-title" "") (cond .centered_text "bam-centered-text" "") }}
 
 <div class="{{ $container_classes }}">
   <h2>{{ .title }}</h2>
