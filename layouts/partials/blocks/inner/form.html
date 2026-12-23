@@ -2,5 +2,7 @@
 
 <div class="{{ $container_classes }}">
   <h2>{{ .title }}</h2>
-  {{ .form }}
+  <div class="bam-centered bam-form">
+    {{ .form | safeHTML }}
+  </div>
 </div>

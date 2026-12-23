@@ -1,4 +1,4 @@
-{{ range .Params.blocks }}
+{{ range . }}
   {{ if templates.Exists (printf "partials/blocks/%s.html" .type) }}
     {{ partial (printf "blocks/%s.html" .type) . }}
   {{ else }}

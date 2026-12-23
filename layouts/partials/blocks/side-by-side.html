@@ -1,0 +1,8 @@
+{{ $side_by_side := partial "blocks/inner/side-by-side.html" (dict
+  "left" .left
+  "right" .right
+) }}
+
+{{ partial "section.html" (dict
+  "content" $side_by_side
+) }}

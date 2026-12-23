@@ -34,7 +34,7 @@ title = "Boroughbridge Academy of Music"
 
 [[menus.main]]
   name = "Student / Parent Login"
-  pageRef = "/student-parent-login"
+  url = "https://app.mymusicstaff.com/"
   weight = 7
 
 [[menus.main]]
@@ -46,11 +46,6 @@ title = "Boroughbridge Academy of Music"
   name = "Testimonials"
   pageRef = "/testimonials"
   weight = 9
-
-[[menus.main]]
-  name = "Upcoming Events"
-  pageRef = "/upcoming-events"
-  weight = 10
 
 [[menus.main]]
   name = "Upcoming Events"

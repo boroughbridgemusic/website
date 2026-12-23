@@ -185,9 +185,27 @@ h6 {
   border: none;
   border-radius: 0.5rem;
 }
+.bam-information img {
+  padding-bottom: 1rem;
+  width: 100%;
+  height: auto;
+}
 
 .bam-poster img {
   height: 80vh;
+}
+
+.bam-form iframe {
+  width: 100%;
+}
+
+.bam-side-by-side {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+.bam-side-by-side > div {
+  flex: 1;
 }
 
 @media only screen and (max-width: 768px) {
@@ -226,5 +244,9 @@ h6 {
     width: 100%;
     box-sizing: border-box;
     background: rgb(255 255 255 / 70%);
+  }
+
+  .bam-side-by-side {
+    flex-direction: column;
   }
 }
